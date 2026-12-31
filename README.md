@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jefry-ramos-castillo-a3b25128a/"><img src="assets/red-linkedin.svg" width="32%" alt="LinkedIn: Jefry Ramos Castillo"></a>
-  <a href="https://www.tiktok.com/@iam.jefra"><img src="assets/red-tiktok.svg" width="32%" alt="TikTok: @iam.jefra"></a>
+  <a href="https://www.tiktok.com/@jefrabit"><img src="assets/red-tiktok.svg" width="32%" alt="TikTok: @jefrabit"></a>
   <a href="mailto:jeframoscas@gmail.com"><img src="assets/red-correo.svg" width="32%" alt="Correo: jeframoscas@gmail.com"></a>
 </p>
 
@@ -86,6 +86,6 @@ Traducción automática entre **español, quechua y aimara** (variante surandina
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jefry-ramos-castillo-a3b25128a/"><img src="assets/red-linkedin.svg" width="32%" alt="LinkedIn: Jefry Ramos Castillo"></a>
-  <a href="https://www.tiktok.com/@iam.jefra"><img src="assets/red-tiktok.svg" width="32%" alt="TikTok: @iam.jefra"></a>
+  <a href="https://www.tiktok.com/@jefrabit"><img src="assets/red-tiktok.svg" width="32%" alt="TikTok: @jefrabit"></a>
   <a href="mailto:jeframoscas@gmail.com"><img src="assets/red-correo.svg" width="32%" alt="Correo: jeframoscas@gmail.com"></a>
 </p>
